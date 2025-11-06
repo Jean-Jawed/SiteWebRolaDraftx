@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rola KHAYYAT - Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Rola KHAYYAT - Photographer & Curator">
+    <meta property="og:description" content="Lebanese interdisciplinary artist and curator based in Brooklyn, NY">
+    <meta property="og:image" content="images/lebanon1.jpg">
+    <meta property="og:type" content="website">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="main-page">
+    <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <nav class="sidebar" id="sidebar">
+        <div class="site-title" id="siteTitle">R KHAYYAT</div>
+        <div class="menu-section">
+            <div class="menu-item expandable" data-section="curatorial">
+                <span class="menu-title">Curatorial Projects</span>
+                <div class="submenu">
+                    <div class="submenu-item" data-project="projectA">Project A</div>
+                    <div class="submenu-item" data-project="projectB">Project B</div>
+                    <div class="submenu-item" data-project="projectC">Project C</div>
+                </div>
+            </div>
+            
+            <div class="menu-item expandable" data-section="personal">
+                <span class="menu-title">Personnal Works</span>
+                <div class="submenu">
+                    <div class="submenu-item" data-project="project1">Project 1</div>
+                    <div class="submenu-item" data-project="project2">Project 2</div>
+                    <div class="submenu-item" data-project="project3">Project 3</div>
+                </div>
+            </div>
+            
+            <div class="menu-item" data-page="about">About Rola</div>
+            <div class="menu-item" data-page="contact">Contact</div>
+            <div class="menu-item" data-page="insta">Insta</div>
+        </div>
+        
+        <div class="footer">
+            © Rola KHAYYAT 2025<br>
+            Website by <a href="https://javed.fr" target="_blank">Jawed</a>
+        </div>
+    </nav>
+    
+    <main class="content-area" id="contentArea">
+        <div class="placeholder">Select a project</div>
+        
+        <div class="project-display" id="projectDisplay">
+            <h1 class="project-title" id="projectTitle"></h1>
+            <p class="project-description" id="projectDescription"></p>
+            <div class="project-images" id="projectImages"></div>
+        </div>
+        
+        <div class="about-content" id="aboutContent">
+            <p>Rola Khayyat is a Lebanese interdisciplinary artist and curator based in Brooklyn, NY. Her work explores new dimensions on the representation of war, memory, and identity. Rola has curated shows in Beirut, Thessaloniki, and New York, such as the BEYroute for the third Thessaloniki Bienniale, Lattice Work at the Black and White gallery, Simmer at Kunstraum LLC. and Light in Wartime at apexart. Her work has been exhibited widely, including exhibitions at the Macedonian Museum of Contemporary Art, Okk / raum 29, Catalyst Arts Belfast Photo Festival 2013, the 21st International Istanbul Art Fair and North of History (NY). Khayyat received her B.A. in historical studies from the American University of Beirut (2003), a diploma in Intensive Drawing from the Florence Academy of Art (2005) and an MFA in Visual Arts from Columbia University (2016).</p>
+        </div>
+        
+        <div class="contact-content" id="contactContent">
+            <p>For inquiries, please reach out via email or social media.</p>
+        </div>
+    </main>
+    
+    <div class="lightbox" id="lightbox">
+        <span class="close-lightbox" id="closeLightbox">&times;</span>
+        <img src="" alt="" id="lightboxImage">
+        <div class="lightbox-nav">
+            <button class="nav-btn prev" id="prevBtn">&#8249;</button>
+            <button class="nav-btn next" id="nextBtn">&#8250;</button>
+        </div>
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
